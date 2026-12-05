@@ -45,7 +45,7 @@
     </build>
 
     <properties>
-        <lombok.version>1.18.26</lombok.version>
+        <lombok.version>1.18.48</lombok.version>
     </properties>
 
 </project>
